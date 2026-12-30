@@ -41,7 +41,8 @@ ESP32, DS18B20 temperature sensor, DS3231 clock, microSD card module, buzzer and
 
 ## Files
 
-- [Project report (PDF)](Cold_Chain_Logger_Project_Report.pdf) and an [editable Word version](Cold_Chain_Logger_Project_Report.docx)
+- [Project report (PDF)](Cold_Chain_Logger_Project_Report.pdf)
+- [Editable Word version of the report](Cold_Chain_Logger_Project_Report.docx) (download it to open it, because GitHub can't preview Word files)
 - [Code](ColdChainLogger.ino)
 - `simulated_24h_log.csv`: log from the 24-hour software run (Section 6.3 of the report)
 - `medicine_data`: logs from the Medicine-mode software tests (Section 6.5), covering a 24-hour run, alarms, a sensor fault, a removed SD card and a power cut
