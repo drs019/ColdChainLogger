@@ -1,0 +1,23 @@
+scenario,unixtime,local_time,event,detail,alarm_active,sensor_fault,storage_fault,reading_count,breach_count
+medicine_mode,1797820961,2026-12-21 08:12:41,deploy,accepted,0,0,0,0,0
+medicine_mode,1797907361,2026-12-22 08:12:41,summary,completed,0,0,0,1441,15
+alarm_test,1797912161,2026-12-22 09:32:41,deploy,accepted,0,0,0,0,0
+alarm_test,1797913661,2026-12-22 09:57:41,first_excursion,temperature alarm armed,1,0,0,26,1
+alarm_test,1797913735,2026-12-22 09:58:55,silence,alarm stopped alert remains,0,0,0,27,2
+alarm_test,1797914621,2026-12-22 10:13:41,recovered,temperature in range,0,0,0,42,16
+alarm_test,1797916661,2026-12-22 10:47:41,second_excursion,alarm re-armed,1,0,0,76,17
+alarm_test,1797918161,2026-12-22 11:12:41,summary,completed,0,0,0,101,28
+sensor_fault_test,1797919961,2026-12-22 11:42:41,deploy,accepted,0,0,0,0,0
+sensor_fault_test,1797920141,2026-12-22 11:45:41,probe_disconnected,injected sensor disconnect,0,0,0,4,0
+sensor_fault_test,1797920203,2026-12-22 11:46:43,sensor_fault,ERR stored and alarm active,1,1,0,5,1
+sensor_fault_test,1797920263,2026-12-22 11:47:43,probe_reconnected,sensor restored,1,1,0,6,2
+sensor_fault_test,1797920322,2026-12-22 11:48:42,recovered,normal row and alarm clear,0,0,0,7,2
+sd_card_test,1797921761,2026-12-22 12:12:41,deploy,accepted,0,0,0,0,0
+sd_card_test,1797921941,2026-12-22 12:15:41,card_removed,injected card removal,0,0,0,4,0
+sd_card_test,1797922001,2026-12-22 12:16:41,storage_fault,no row saved alarm active,1,0,1,5,0
+sd_card_test,1797922061,2026-12-22 12:17:41,card_inserted,card restored,1,0,1,6,0
+sd_card_test,1797922121,2026-12-22 12:18:41,recovered,saving resumed,0,0,0,7,0
+power_interruption_test,1797923561,2026-12-22 12:42:41,deploy,accepted,0,0,0,0,0
+power_interruption_test,1797923819,2026-12-22 12:46:59,power_off,power cut injected,0,0,0,5,0
+power_interruption_test,1797924037,2026-12-22 12:50:37,power_on,deployment and summary restored before next reading,0,0,0,5,0
+power_interruption_test,1797924037,2026-12-22 12:50:37,recovered,automatic reading saved,0,0,0,6,0

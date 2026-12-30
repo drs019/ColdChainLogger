@@ -1,0 +1,54 @@
+connector,what it takes,pin,pin label,net,x_mm,y_mm
+J1,"ESP32 board, row A (socket 1x15)",1,VIN,5V,62.23,17.78
+J1,"ESP32 board, row A (socket 1x15)",2,GND,GND,64.77,17.78
+J1,"ESP32 board, row A (socket 1x15)",3,D13,not connected,67.31,17.78
+J1,"ESP32 board, row A (socket 1x15)",4,D12,not connected,69.85,17.78
+J1,"ESP32 board, row A (socket 1x15)",5,D14,not connected,72.39,17.78
+J1,"ESP32 board, row A (socket 1x15)",6,D27,BUZ,74.93,17.78
+J1,"ESP32 board, row A (socket 1x15)",7,D26,not connected,77.47,17.78
+J1,"ESP32 board, row A (socket 1x15)",8,D25,not connected,80.01,17.78
+J1,"ESP32 board, row A (socket 1x15)",9,D33,not connected,82.55,17.78
+J1,"ESP32 board, row A (socket 1x15)",10,D32,not connected,85.09,17.78
+J1,"ESP32 board, row A (socket 1x15)",11,D35,not connected,87.63,17.78
+J1,"ESP32 board, row A (socket 1x15)",12,D34,not connected,90.17,17.78
+J1,"ESP32 board, row A (socket 1x15)",13,VN,not connected,92.71,17.78
+J1,"ESP32 board, row A (socket 1x15)",14,VP,not connected,95.25,17.78
+J1,"ESP32 board, row A (socket 1x15)",15,EN,not connected,97.79,17.78
+J2,"ESP32 board, row B (socket 1x15)",1,3V3,3V3,62.23,43.18
+J2,"ESP32 board, row B (socket 1x15)",2,GND,GND,64.77,43.18
+J2,"ESP32 board, row B (socket 1x15)",3,D15,not connected,67.31,43.18
+J2,"ESP32 board, row B (socket 1x15)",4,D2,not connected,69.85,43.18
+J2,"ESP32 board, row B (socket 1x15)",5,D4,DAT,72.39,43.18
+J2,"ESP32 board, row B (socket 1x15)",6,RX2,not connected,74.93,43.18
+J2,"ESP32 board, row B (socket 1x15)",7,TX2,not connected,77.47,43.18
+J2,"ESP32 board, row B (socket 1x15)",8,D5,SD_CS,80.01,43.18
+J2,"ESP32 board, row B (socket 1x15)",9,D18,SD_SCK,82.55,43.18
+J2,"ESP32 board, row B (socket 1x15)",10,D19,SD_MISO,85.09,43.18
+J2,"ESP32 board, row B (socket 1x15)",11,D21,SDA,87.63,43.18
+J2,"ESP32 board, row B (socket 1x15)",12,RX0,not connected,90.17,43.18
+J2,"ESP32 board, row B (socket 1x15)",13,TX0,not connected,92.71,43.18
+J2,"ESP32 board, row B (socket 1x15)",14,D22,SCL,95.25,43.18
+J2,"ESP32 board, row B (socket 1x15)",15,D23,SD_MOSI,97.79,43.18
+J3,5 V in (screw terminal),1,5V,5V,17.78,7.62
+J3,5 V in (screw terminal),2,GND,GND,12.7,7.62
+J4,Lead to the buzzer module (header 1x3),1,VCC,3V3,33.02,5.08
+J4,Lead to the buzzer module (header 1x3),2,I/O,BUZ,33.02,7.62
+J4,Lead to the buzzer module (header 1x3),3,GND,GND,33.02,10.16
+J5,Lead to the microSD module (header 1x6),1,GND,GND,30.48,46.99
+J5,Lead to the microSD module (header 1x6),2,VCC,5V,33.02,46.99
+J5,Lead to the microSD module (header 1x6),3,MISO,SD_MISO,35.56,46.99
+J5,Lead to the microSD module (header 1x6),4,MOSI,SD_MOSI,38.1,46.99
+J5,Lead to the microSD module (header 1x6),5,SCK,SD_SCK,40.64,46.99
+J5,Lead to the microSD module (header 1x6),6,CS,SD_CS,43.18,46.99
+J6,DS3231 module (header 1x5),1,3V3,3V3,66.04,53.34
+J6,DS3231 module (header 1x5),2,SDA,SDA,66.04,55.88
+J6,DS3231 module (header 1x5),3,SCL,SCL,66.04,58.42
+J6,DS3231 module (header 1x5),4,NC,not connected,66.04,60.96
+J6,DS3231 module (header 1x5),5,GND,GND,66.04,63.5
+J7,DS18B20 probe (screw terminal),1,DAT,DAT,12.7,63.5
+J7,DS18B20 probe (screw terminal),2,VCC,3V3,17.78,63.5
+J7,DS18B20 probe (screw terminal),3,GND,GND,22.86,63.5
+R1,4.7k pull-up,1,1,DAT,12.7,54.61
+R1,4.7k pull-up,2,2,3V3,22.86,54.61
+C1,"100 uF, 10 V",1,+,5V,22.86,7.62
+C1,"100 uF, 10 V",2,-,GND,25.4,7.62
